@@ -23,4 +23,4 @@ Early development. Not published as a ChatGPT plugin and not ready for remote ex
 
 ## Licensing
 
-Apache-2.0 is the intended license; see LICENSE when added.
+Licensed under Apache-2.0; see [LICENSE](LICENSE).
